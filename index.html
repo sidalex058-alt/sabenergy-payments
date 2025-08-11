@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Płatność Przelewy24</title>
+</head>
+<body>
+    <h1>Przekierowanie do płatności...</h1>
+    <form name="p24" action="https://cart.przelewy24.pl/index/add" method="post" accept-charset="utf-8">
+      <input type="hidden" name="p24_crc" value="814a31a364f9bde33e015f924d5e501e63bf9c98" />
+      <input type="hidden" name="p24_id_salesman" value="347175" />
+      <input type="hidden" name="p24_salesman_key" value="8765a5fc" />
+      <input type="hidden" name="p24_currency" value="pln">
+      <input type="hidden" name="p24_name" value="test" />
+      <input type="hidden" name="p24_amount" value="50" />
+      <input type="hidden" name="p24_number" value="1" />
+      <input type="hidden" name="p24_add" value="1" />
+    </form>
+    <script>
+        document.forms['p24'].submit();
+    </script>
+</body>
+</html>
